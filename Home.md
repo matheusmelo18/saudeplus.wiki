@@ -13,7 +13,7 @@ A IA também disponibilizaria um código de acesso que o médico poderia utiliza
 
 
 ## Metodologia
-[INSERT INTRODUCTION TEXT]
+
 
 ### Front-end
 Para o Front-end, foram utilizadas as liguagens de _HTML_, _CSS_ e _TypeScript_. A partir de dicas da monitoria, foram utilizados layouts disponibilizados no site [W3Schools](https://www.w3schools.com/) para a composição de caixas de texto, quadros canvas e scrollbars.
@@ -21,4 +21,4 @@ Para o Front-end, foram utilizadas as liguagens de _HTML_, _CSS_ e _TypeScript_.
 ### Back-end
 Para o Back-end, foi utilizada a linguagem Java, por motivos de familiaridade. A partir das dicas do blog 'Blah blah' foi adicionada a  API do OpenAI, para a utilização do ChatGPT como IA deste projeto.
 
-Adicionado o controle de acesso
+A ideia original para a confecção do projeto era utilizar da linguagem Java a fim de integrar interface, código, banco de dados e a API do ChatGPT em uma solução mais "compacta". Após uma conversa com os monitores, foi optada por trocar a linguagem de programação para Python ao perceber que começar do 0 em Python seria mais rápido do que terminar o que estava sendo feito da outra forma. 
