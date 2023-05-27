@@ -1,0 +1,7 @@
+Este trabalho visa criar uma plataforma para direcionar pacientes a profissionais da área da saúde adequados para seus problemas, visando reduzir filas de espera e o gasto de tempo desnecessário.
+
+Para fazer isso, decidiu-se utilizar uma Inteligencia Artificial (IA), baseada no modelo ChatBot, para avaliar uma descrição de sintomas/preocupaçõs relacionadas ao bem-estar relatada pelo usuário (paciente), comparar sintomas com um banco de dados e sugerir diversas opções de médicos especializados próximos para consulta.
+
+~~A IA também oferececria uma opção para agendar consultas com clínicas parceiras.~~ (Descartado por motivos de proteção de dados)
+
+A Ia também disponibilizaria um código de acesso que o médico poderia utilizar para ler um pré-diagnóstico gerado pela IA, esse seria de acesso exclusivo do médico, a fim de evitar auto-diagnósticos e a busca por tratamentos sem o acompanhamento médico.
