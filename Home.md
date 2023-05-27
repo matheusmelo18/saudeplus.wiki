@@ -34,5 +34,5 @@ Enquanto havia um grupo de Front-End desenvolvendo os botões e as funcionalidad
 
 Continuando com a programação da proposta, houve algumas confusões na hora de utilizar os comandos de push, commit e clone, gerando, de alguma forma, duas branches completamente separadas que nunca tinham um ponto em comum. Para solucionarmos este engano, buscamos entender mais de git e também recorremos aos monitores sempre presentes.
 
-O último obstáculo que enfrentamos foi a reta final para terminarmos de fato todo nosso código. Fomos surpreendidos com problemas de tipos de variáveis, que se conflitavam entre o código do Back-End (JSON) que receberia as informações do Front-End (String). Após várias tentativas de solucionar esta questão, buscamos auxílio dos monitores mais uma vez, e entendemos de onde este conflito se originava, concluindo então a confeccção de nosso projeto.
+O último obstáculo que enfrentamos foi a reta final para terminarmos de fato todo nosso código. Fomos surpreendidos com problemas de tipos de variáveis, que se conflitavam entre o código do Back-End (JSON) que receberia as informações do Front-End (String). Após várias tentativas de solucionar esta questão, buscamos auxílio dos monitores mais uma vez, e entendemos de onde este conflito se originava, concluindo então a confecção de nosso projeto.
 
