@@ -5,12 +5,9 @@ Aqui será relatado todos os processos e etapas do Projeto Saúde+, da 6a Hackat
 ## Objetivo
 Este trabalho visa criar uma plataforma para direcionar pacientes a profissionais da área da saúde adequados para seus problemas, visando reduzir filas de espera e a perda de tempo, tanto dos doutores quanto dos pacientes.
 
-Para fazer isso, decidiu-se utilizar uma Inteligencia Artificial (IA), baseada no modelo da OpenIa, para avaliar uma descrição de sintomas/preocupações relacionadas ao bem-estar relatada pelo usuário (paciente), comparar sintomas com um banco de dados e sugerir diversas opções de médicos especializados próximos.
+Para fazer isso, decidiu-se utilizar uma Inteligencia Artificial (IA), baseada no modelo da OpenIA, para avaliar uma descrição de sintomas/preocupações relacionadas ao bem-estar relatada pelo usuário (paciente), comparar sintomas com uma grande proporção de dados disponíveis na Internet e sugerir diversas opções de médicos especializados próximos.
 
-~~A IA também oferececria uma opção para agendar consultas com clínicas parceiras.~~  (Descartado por motivos de proteção de dados)
-
-A IA também disponibilizaria um código de acesso que o médico poderia utilizar para ler um pré-diagnóstico gerado pela IA, esse seria de acesso exclusivo do médico, a fim de evitar _auto-diagnósticos_ e a busca por tratamentos sem acompanhamento profissional.
-
+Com essas ideias, nossa proposta era criar um ambiente virtual acessível, contando com uma inteligência artificial modelo GPT super 3.5 que poderia interpretar os sintomas inseridos e avaliar qual seria o profissional da saúde ideal para lidar com tais questões. Desta forma, hospitais não precisariam gastar leitos com pessoas que seriam redirecionadas, iriam ter menos filas, beneficiando aqueles que realmente precisassem de um atendimento médico mais urgente, e indiretamente, salvando vidas. 
 
 ## Metodologia
 
