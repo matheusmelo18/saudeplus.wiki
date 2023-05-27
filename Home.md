@@ -9,4 +9,4 @@ Para fazer isso, decidiu-se utilizar uma Inteligencia Artificial (IA), baseada n
 
 ~~A IA também oferececria uma opção para agendar consultas com clínicas parceiras.~~ (Descartado por motivos de proteção de dados)
 
-A Ia também disponibilizaria um código de acesso que o médico poderia utilizar para ler um pré-diagnóstico gerado pela IA, esse seria de acesso exclusivo do médico, a fim de evitar _auto-diagnósticos_ e a busca por tratamentos sem acompanhamento profissional.
+A IA também disponibilizaria um código de acesso que o médico poderia utilizar para ler um pré-diagnóstico gerado pela IA, esse seria de acesso exclusivo do médico, a fim de evitar _auto-diagnósticos_ e a busca por tratamentos sem acompanhamento profissional.
