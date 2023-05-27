@@ -26,7 +26,7 @@ Após o ajustar a interface da página, havia finalmente chegado a hora de adici
 
 Contando com o auxílio dos incríveis monitores e com muita perseverança, conseguimos ultrapassar esta barreira, deixando o caminho mais "limpo" e aproximando-se cada vez mais de um website bem polido, definindo margens e tamanho de fontes que se adequassem à interface criada.
 
-Por fim, no nosso tempo de sobra (aproximadamente 2 horas), focamos em aperfeiçoar nossa mais nova página de identificação de sintomas e orientação do paciente para se tornar um site elegante, limpo e chamativo.
+Por fim, no nosso tempo de sobra (aproximadamente 2 horas), focamos em aperfeiçoar nossa mais nova página de identificação de sintomas e orientação do paciente para se tornar um site elegante, limpo e atraente com suas cores mais leves.
 
 ### Back-end
 Para o Back-end, a ideia original era utilizar da linguagem Java a fim de integrar interface, código, banco de dados e a API do ChatGPT em uma solução mais "compacta". Após uma conversa com os monitores, foi optado por trocar a linguagem de programação para Python ao perceber que começar do 0 em Python seria mais rápido do que terminar o que estava sendo feito da outra forma. 
