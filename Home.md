@@ -2,6 +2,14 @@ Bem-vindo à Wiki do Saúde+!
 
 Aqui será relatado todos os processos e etapas do Projeto Saúde+, da 6a Hackatona da PUCRS.
 
+### Integrantes
+Arthur Antunes de Souza Both - Terceiro semestre de Engenharia de Software
+Guilherme da Rosa Bohm - Primeiro semestre de Engenharia de Software
+Henrique Ferrsri Knack - Primeiro semestre de Engenharia de Software
+Matheus Neto Melo - Primeiro semestre de Sistemas de Informação
+Miguel de Oliveira Farias Warken - Terceiro semestre de Ciência da Computação
+Stéfano de Paris Carraro - Primeiro semestre de Engenharia de Software
+
 ## Objetivo
 Este trabalho visa criar uma plataforma para direcionar pacientes a profissionais da área da saúde adequados para seus problemas, visando reduzir filas de espera e a perda de tempo, tanto dos doutores quanto dos pacientes.
 
